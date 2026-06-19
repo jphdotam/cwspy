@@ -54,3 +54,8 @@ data/
 *.cvi42wsx
 *.dcm
 *.dicom
+
+# Test data lives under tests/data/ but only the dir + README are tracked
+tests/data/*
+!tests/data/.gitkeep
+!tests/data/README.md
